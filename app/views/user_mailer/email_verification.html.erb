@@ -1,11 +1,9 @@
 <p>Hey there,</p>
 
-<p>This is to confirm that <%= @user.email %> is the email you want to use on your account. If you ever lose your password, that's where we'll email a reset link.</p>
+<p>You (or someone pretending to be you) have registered for an account on jam.coop.</p>
 
-<p><strong>You must hit the link below to confirm that you received this email.</strong></p>
+<p>To complete your registration, please follow this link:</p>
 
-<p><%= link_to "Yes, use this email for my account", identity_email_verification_url(sid: @signed_id) %></p>
+<p><%= link_to nil, identity_email_verification_url(sid: @signed_id) %></p>
 
-<hr>
-
-<p>Have questions or need help? Just reply to this email and our support team will help you sort it out.</p>
+<p>If you did not register, please ignore this email. If you have questions, please reply to this email.</p>
