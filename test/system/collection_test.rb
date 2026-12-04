@@ -51,9 +51,12 @@ class CollectionTest < ApplicationSystemTestCase
     fill_in 'Email', with: user.email
     fill_in 'Password', with: 'Secret1*3*5*'
     fill_in 'Password confirmation', with: 'Secret1*3*5*'
-    perform_enqueued_jobs do
-      click_on 'Sign up'
-    end
+    click_on 'Sign up'
+    click_on 'Send verification email'
+    assert_text 'We sent a verification email to your email address'
+
+    perform_enqueued_jobs
+
     visit verify_email_url
     assert_text 'Thank you for verifying your email address'
 

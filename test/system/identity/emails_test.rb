@@ -18,11 +18,9 @@ module Identity
       end
 
       assert_text 'Your email has been changed'
+      assert_text 'To continue using jam.coop you need to verify your email address'
 
-      visit account_path
-      assert_text 'We sent a verification email to the address below'
-
-      click_on 'Re-send verification email'
+      click_on 'Send verification email'
       assert_text 'We sent a verification email to your email address'
     end
 

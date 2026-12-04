@@ -19,10 +19,7 @@ class RegistrationsController < ApplicationController
       session_record = @user.sessions.create!
       cookies.signed.permanent[:session_token] = { value: session_record.id, httponly: true }
 
-      send_email_verification
-      redirect_to root_path,
-                  notice: "Welcome! You have signed up successfully. We have sent an email to #{@user.email}.
-                           Please check your inbox to finish creating your account."
+      redirect_to account_path
     else
       render :new, status: :unprocessable_content
     end

@@ -41,18 +41,11 @@ class RegistrationsControllerTest < ActionDispatch::IntegrationTest
     assert cookies[:session_token]
   end
 
-  test '#create redirects to the home page' do
+  test '#create redirects to the account page' do
     post sign_up_path,
          params: { email: 'user@example.com', password: 'Secret1*3*5*', password_confirmation: 'Secret1*3*5*' }
 
-    assert_redirected_to root_path
-  end
-
-  test '#create sends an email verification email' do
-    assert_enqueued_emails 1 do
-      post sign_up_path,
-           params: { email: 'user@example.com', password: 'Secret1*3*5*', password_confirmation: 'Secret1*3*5*' }
-    end
+    assert_redirected_to account_path
   end
 
   test '#create shows an error if data is unprocessable' do

@@ -14,14 +14,14 @@ module Identity
         post identity_email_verification_path
       end
 
-      assert_redirected_to root_path
+      assert_redirected_to account_path
     end
 
     test 'should verify email' do
       sid = @user.email_verification_tokens.create.signed_id(expires_in: 2.days)
 
       get identity_email_verification_path(sid:, email: @user.email)
-      assert_redirected_to root_path
+      assert_redirected_to account_path
     end
 
     test 'should not verify email with expired token' do
