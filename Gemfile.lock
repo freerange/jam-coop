@@ -474,7 +474,7 @@ GEM
       ffi (~> 1.12)
       logger
     ruby2_keywords (0.0.5)
-    rubyzip (3.7.0)
+    rubyzip (3.7.1)
     securerandom (0.4.1)
     solid_queue (1.7.2)
       activejob (>= 7.1)
