@@ -52,6 +52,12 @@ module Admin
       assert_equal 'Tracks added', flash[:notice]
     end
 
+    test 'should handle no files being selected' do
+      post create_multiple_admin_artist_album_tracks_path(@album.artist, @album), params: { original: [] }
+
+      assert_response :unprocessable_content
+    end
+
     test 'should obtains track title from metadata or filename when creating multiple tracks' do
       blobs = [
         ActiveStorage::Blob.create_and_upload!(

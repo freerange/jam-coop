@@ -33,13 +33,13 @@ module Admin
     def create_multiple
       @tracks = params[:original].compact_blank.map do |original|
         blob = ActiveStorage::Blob.find_signed!(original)
-        authorize Track.new(album: @album, original:, title: Track.title_from(blob))
+        authorize @album.tracks.new(original:, title: Track.title_from(blob))
       end
 
-      if @tracks.all?(&:save)
+      if @tracks.any? && @tracks.all?(&:save)
         redirect_to admin_artist_album_path(@album.artist, @album), notice: 'Tracks added'
       else
-        @track = @album.tracks.new
+        @track = authorize @album.tracks.new
         render :multiple, status: :unprocessable_content
       end
     end
