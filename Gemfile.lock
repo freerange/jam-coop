@@ -430,9 +430,9 @@ GEM
       rbs (>= 4.0.0)
       tsort
     redcarpet (3.6.1)
-    redis (6.0.0)
-      redis-client (= 0.30.1)
-    redis-client (0.30.1)
+    redis (6.1.1)
+      redis-client (= 0.31.0)
+    redis-client (0.31.0)
       connection_pool
     regexp_parser (2.13.4)
     reline (0.7.0)
@@ -578,7 +578,7 @@ DEPENDENCIES
   rails_cloudflare_turnstile
   ransack
   redcarpet (~> 3.6)
-  redis (~> 6.0)
+  redis (~> 6.1)
   rollbar
   rss
   rubocop-capybara
