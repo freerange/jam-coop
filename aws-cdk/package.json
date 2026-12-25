@@ -12,7 +12,7 @@
   "devDependencies": {
     "@swc/core": "^1.16.30",
     "@types/node": "^26.6.12",
-    "aws-cdk": "2.1150.0",
+    "aws-cdk": "2.1151.0",
     "tsx": "^4.23.0",
     "typescript": "~7.0.2"
   },
