@@ -47,7 +47,7 @@ GEM
       erubi (~> 1.11)
       rails-dom-testing (~> 2.2)
       rails-html-sanitizer (~> 1.6, >= 1.7.2)
-    active_link_to (1.0.5)
+    active_link_to (1.1.1)
       actionpack
       addressable
     active_storage_validations (3.0.6)
@@ -91,13 +91,14 @@ GEM
       public_suffix (>= 2.0.2, < 8.0)
     ast (2.4.3)
     authentication-zero (4.0.3)
-    avo (4.1.15)
+    avo (4.5.27)
       actionview (>= 6.1)
       active_link_to
       activerecord (>= 6.1)
       activesupport (>= 6.1)
       addressable
       avo-icons (>= 0.1.2)
+      csv
       docile
       meta-tags
       pagy (>= 43.0)
@@ -106,7 +107,7 @@ GEM
       turbo_power (>= 0.6.0)
       view_component (>= 3.7.0)
       zeitwerk (>= 2.6.12)
-    avo-icons (0.2.1)
+    avo-icons (1.6.0)
       inline_svg
     aws-eventstream (1.4.1)
     aws-partitions (1.1330.0)
@@ -170,7 +171,7 @@ GEM
     dotenv-rails (3.2.0)
       dotenv (= 3.2.0)
       railties (>= 6.1)
-    drb (2.3.0)
+    drb (2.3.2)
     erb (6.1.0)
     erubi (1.13.1)
     et-orbi (1.4.2)
@@ -233,7 +234,7 @@ GEM
       actionview (>= 7.0.0)
       activesupport (>= 7.0.0)
     jmespath (1.7.0)
-    json (3.3.1)
+    json (3.3.2)
     language_server-protocol (3.17.0.6)
     launchy (3.1.1)
       addressable (~> 2.8)
@@ -304,16 +305,16 @@ GEM
     net-smtp (0.5.2)
       net-protocol
     nio4r (2.8.1)
-    nokogiri (1.19.8)
+    nokogiri (1.20.0)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
-    nokogiri (1.19.8-arm64-darwin)
+    nokogiri (1.20.0-arm64-darwin)
       racc (~> 1.4)
-    nokogiri (1.19.8-x86_64-darwin)
+    nokogiri (1.20.0-x86_64-darwin)
       racc (~> 1.4)
-    nokogiri (1.19.8-x86_64-linux-gnu)
+    nokogiri (1.20.0-x86_64-linux-gnu)
       racc (~> 1.4)
-    pagy (43.6.1)
+    pagy (43.9.1)
       json
       uri
       yaml
@@ -343,7 +344,7 @@ GEM
     prism (2.3.0-arm64-darwin)
     prism (2.3.0-x86_64-darwin)
     prism (2.3.0-x86_64-linux-gnu)
-    prop_initializer (0.4.0)
+    prop_initializer (1.0.0)
       zeitwerk (>= 2.6.18)
     propshaft (1.3.2)
       actionpack (>= 7.0.0)
@@ -498,7 +499,7 @@ GEM
     turbo-rails (2.0.23)
       actionpack (>= 7.1.0)
       railties (>= 7.1.0)
-    turbo_power (0.8.0)
+    turbo_power (0.9.1)
       turbo-rails (>= 1.3.0)
     tzinfo (2.0.6)
       concurrent-ruby (~> 1.0)
@@ -525,7 +526,7 @@ GEM
     yaml (0.4.0)
     yard (0.9.46)
     zaru (1.1)
-    zeitwerk (2.8.3)
+    zeitwerk (2.8.4)
 
 PLATFORMS
   arm64-darwin-22
